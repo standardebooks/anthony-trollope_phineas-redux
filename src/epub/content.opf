@@ -31,30 +31,30 @@
 		<dc:title id="title">Phineas Redux</dc:title>
 		<meta property="file-as" refines="#title">Phineas Redux</meta>
 		<dc:subject id="subject-1">London (England)--Fiction</dc:subject>
-		<dc:subject id="subject-2">Psychological fiction</dc:subject>
-		<dc:subject id="subject-3">Political fiction</dc:subject>
-		<dc:subject id="subject-4">Legislators--Fiction</dc:subject>
-		<dc:subject id="subject-5">Palliser, Plantagenet (Fictitious character)--Fiction</dc:subject>
-		<dc:subject id="subject-6">Widowers--Fiction</dc:subject>
-		<dc:subject id="subject-7">Dublin (Ireland)--Fiction</dc:subject>
-		<dc:subject id="subject-8">Suspense fiction</dc:subject>
-		<dc:subject id="subject-9">Legislators--Crimes against--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh2008106611</meta>
+		<dc:subject id="subject-2">Psychological fiction</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh85108438</meta>
+		<dc:subject id="subject-3">Political fiction</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh85104355</meta>
+		<dc:subject id="subject-4">Legislators--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh2008106897</meta>
+		<dc:subject id="subject-5">Palliser, Plantagenet (Fictitious character)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">sh2008108859</meta>
+		<dc:subject id="subject-6">Widowers--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-6">LCSH</meta>
 		<meta property="term" refines="#subject-6">sh2008113433</meta>
+		<dc:subject id="subject-7">Dublin (Ireland)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-7">LCSH</meta>
 		<meta property="term" refines="#subject-7">sh2008102451</meta>
+		<dc:subject id="subject-8">Suspense fiction</dc:subject>
 		<meta property="authority" refines="#subject-8">LCSH</meta>
 		<meta property="term" refines="#subject-8">sh98004883</meta>
+		<dc:subject id="subject-9">Legislators--Crimes against--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-9">LCSH</meta>
 		<meta property="term" refines="#subject-9">sh2009129506</meta>
 		<meta property="schema:genre">Fiction</meta>
